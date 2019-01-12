@@ -30,9 +30,9 @@ Get newest version of the rpython, which is part of the pypy project repository:
 
 (If you already have the repository cloned, just run ``hg pull``.)
 
-Last tested working revision is ``95274``::
+Last tested working revision is ``95586``::
 
-    hg update 95274
+    hg update 95586
 
 rply
 ++++
