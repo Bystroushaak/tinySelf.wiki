@@ -5,6 +5,10 @@ You will need:
 * gcc
 * python
 
+Start with standard dev tools:
+
+    sudo apt install libffi-dev libffi6 pkg-config build-essential
+
 PYPY with PIP
 +++++++++++++
 
