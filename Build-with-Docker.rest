@@ -1,0 +1,10 @@
+It is now possible to build the interpreter with Docker. You'll find all neccessary files in `/build` directory.
+
+Just run::
+
+    sudo make jit
+
+And you'll get two files after a while:
+
+ - tSelf
+ - tSelf-201905071132-amd64.deb
