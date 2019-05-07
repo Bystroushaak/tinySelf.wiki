@@ -10,7 +10,7 @@ PYPY with PIP
 
 You can install pypy from your repositories. For example::
 
-    sudo apt install pypy libffi-dev libffi6
+    sudo apt install pypy libffi-dev libffi6 pkg-config build-essential
 
 PIP for pypy
 ++++++++++++
