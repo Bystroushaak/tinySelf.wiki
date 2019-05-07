@@ -6,5 +6,5 @@ Just run::
 
 And you'll get two files after a while:
 
- - tSelf
- - tSelf-201905071132-amd64.deb
+* tSelf
+* tSelf-201905071132-amd64.deb
