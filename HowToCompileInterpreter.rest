@@ -1,3 +1,5 @@
+Edit: Alternatively you can also [use Docker](Build-with-Docker)
+
 You will need:
 
 * mercurial
