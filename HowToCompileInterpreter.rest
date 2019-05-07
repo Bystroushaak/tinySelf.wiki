@@ -5,12 +5,12 @@ You will need:
 * gcc
 * python
 
-Pypy with PIP
+PYPY with PIP
 +++++++++++++
 
 You can install pypy from your repositories. For example::
 
-    sudo apt install pypy
+    sudo apt install pypy libffi-dev libffi6
 
 PIP for pypy
 ++++++++++++
