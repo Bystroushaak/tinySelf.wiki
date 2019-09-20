@@ -36,9 +36,9 @@ repository:
 
 (If you already have the repository cloned, just run `hg pull`.)
 
-Last tested working revision is `96452`:
+Last tested working revision is `97567` (this is actually important):
 
-    hg update 96452
+    hg update 97567
 
 rply
 ====
